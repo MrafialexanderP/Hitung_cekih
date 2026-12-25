@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" rx="200" fill="#1a1a2e"/>
+  <rect x="200" y="150" width="260" height="380" rx="30" fill="#e63946" transform="rotate(-15 330 340)"/>
+  <rect x="560" y="150" width="260" height="380" rx="30" fill="#0f3460" transform="rotate(10 690 340)"/>
+  <rect x="380" y="200" width="260" height="380" rx="30" fill="#ffd60a"/>
+  <text x="512" y="750" font-size="140" text-anchor="middle" fill="white" font-family="system-ui" font-weight="900">CEKIH</text>
+</svg>
